@@ -1,0 +1,1 @@
+{'books': {103: {'name': 'Data Science', 'author': 'David', 'quantity': 4}, 104: {'name': 'Machine Learning', 'author': 'Robert', 'quantity': 2}, 105: {'name': 'Web Development', 'author': 'Smith', 'quantity': 6}}, 'issued_books': []}
